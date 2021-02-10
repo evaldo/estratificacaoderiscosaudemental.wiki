@@ -4,3 +4,4 @@ O objetivo da colaboração entre estas instituições é promover o intercâmbi
 
 No Projeto estão previstas atividades de pesquisa acadêmica no período entre Agosto de 2020 e Agosto de 2021. As atividades são realizadas por meio de contato direto entre os alunos do PPGGOC-UFMG e profissionais do Hospital Vila Verde, responsáveis pelo apoio à análise dos dados e validação dos resultados.
 
+Atualmente, o Hospital Vila Verde possui uma unidade de atendimento chamada de "hospital dia", onde ocorre o atendimento de aproximadamente 400 pacientes, além do hospital de internação. O atendimento no hospital dia é realizado por equipe multiprofissional composta por médicos, psiquiatras, terapeutas e enfermeiros. Diariamente, a equipe multiprofissional realiza o procedimento de estratificação de riscos, a qual visa mapear dados e informações sobre os níveis de atendimento à população. 
