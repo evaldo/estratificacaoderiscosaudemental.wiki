@@ -1,7 +1,7 @@
 <html>
 <body>
 <h1>Introdução</h1>
-<img src="https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/repository-open-graph-template.png?raw=true" width="600" height="400" align="left" style="float:left; margin-right:10px; margin-bottom:10px"/> 
+<img src="https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/repository-open-graph-template.png?raw=true" width="600" height="380" align="left" style="float:left; margin-right:10px; margin-bottom:10px"/> 
 
 <p align="justify">O projeto da Modelagem Conceitual de Dados Científicos da Estratificação de Riscos em Saúde Mental é resultado da colaboração entre o Hospital Vila Verde Saúde Mental situado em Juiz de Fora, MG com o Programa em Pós-Graduação em Gestão e Organização do Conhecimento da Universidade Federal de Minas Gerais (PPGGOC/UFMG).</p>
 
