@@ -1,1 +1,1 @@
-Anotação Semântica de Dados da Estratificação de Riscos em Saúde Mental
+Anotação Semântica de Dados aplicada à Estratificação de Riscos em Saúde Mental
