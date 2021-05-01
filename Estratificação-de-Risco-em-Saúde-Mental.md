@@ -6,15 +6,16 @@
 
 <p align="justify">A Secretaria de Saúde do Estado Paraná (SESA) por meio da Rede de Saúde Mental elaborou a estratificação de risco como um instrumento para oferecer suporte técnico às equipes de atenção primária (BRASIL, 2011). O instrumento estabelece estratégias de atendimento do que se denomina “condições crônicas de saúde” e assim amplia o acesso da população aos serviços de atenção à saúde no que tange também aos problemas de saúde mental, conforme recomendado pela OMS (OMS, 2008). Para criar a estratificação de riscos a SESA considerou os principais grupos de transtornos mentais nomeados e classificados pela OMS. São eles: transtornos mentais comuns; severos e persistentes; relacionados à dependência de álcool e  outras drogas, com manifestação inicial na infância e/ou adolescência e nos idosos considerando também os fatores que podem agravar ou atenuar as manifestações sintomáticas. A partir destes grupos de transtornos mentais, enumeraram os principais sintomas psicopatológicos, fatores agravantes e atenuantes que podem ser identificados a partir da presença das principais síndromes psicopatológicas contidas dentro dos grupos de transtornos mentais citados baseando-se nos critérios diagnósticos da CID 10 e do DSM IV-R (AMERICAN PSYCHIATRIC ASSOCIATION, 1994; PARANÁ, 2021; WHO, 1993) </p>
 
+
+<p>MELLO, Veronica de Pádua. Caminhos da educação em saúde na atenção básica: proposta de reorganização do grupo do parque. 2015. Tese de Doutorado. Universidade de São Paulo.</p>
+
 <p>MILLER, Charles C.; REARDON, Michael J.; SAFI, Hazim J. Risk stratification: a practical guide for clinicians. Cambridge University Press, 2001.</p>
 
 <p>BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.</p>
 
-<p>ESPÍRITO SANTO (Estado). Protocolo de Classificação de Risco em Saúde Mental. Secretaria do Estado do Espírito Santo. 2018. Disponível em: Protocolo da Classificação de Risco em Saúde Mental. Acesso em 09 de abril de 2021.</p>
+<p>ESPÍRITO SANTO (Estado). Protocolo de Classificação de Risco em Saúde Mental. Secretaria do Estado do Espírito Santo. 2018. Disponível em: <a href="https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsmuOqrvHvAhWNI7kGHc34CpIQFjAAegQIBRAD&url=https%3A%2F%2Fsaude.es.gov.br%2FMedia%2Fsesa%2FProtocolo%2FPROTOCOLO%2520CLASSIFICACAO%2520DE%2520RISCO%2520EM%2520SAUDE%2520MENTAL.pdf&usg=AOvVaw15l0MS2_iw7NToHIFm7rOc">Protocolo da Classificação de Risco em Saúde Mental</a> Acesso em 09 de abril de 2021.</p>
 
-https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsmuOqrvHvAhWNI7kGHc34CpIQFjAAegQIBRAD&url=https%3A%2F%2Fsaude.es.gov.br%2FMedia%2Fsesa%2FProtocolo%2FPROTOCOLO%2520CLASSIFICACAO%2520DE%2520RISCO%2520EM%2520SAUDE%2520MENTAL.pdf&usg=AOvVaw15l0MS2_iw7NToHIFm7rOc
-
-<p></p>
+<p>PARANÁ (Estado). Rede de Saúde Mental. Disponível em: <a href="https://www.saude.pr.gov.br/Pagina/Saude-Mental">SESA</a> Acesso em 09 de abr de 2021.</p>
 
 
 
