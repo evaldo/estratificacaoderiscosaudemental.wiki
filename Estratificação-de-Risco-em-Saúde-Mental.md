@@ -17,6 +17,6 @@
 
 <p>ESPÍRITO SANTO (Estado). Protocolo de Classificação de Risco em Saúde Mental. Secretaria do Estado do Espírito Santo. 2018. Disponível em: <a href="https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsmuOqrvHvAhWNI7kGHc34CpIQFjAAegQIBRAD&url=https%3A%2F%2Fsaude.es.gov.br%2FMedia%2Fsesa%2FProtocolo%2FPROTOCOLO%2520CLASSIFICACAO%2520DE%2520RISCO%2520EM%2520SAUDE%2520MENTAL.pdf&usg=AOvVaw15l0MS2_iw7NToHIFm7rOc">Protocolo da Classificação de Risco em Saúde Mental</a> Acesso em 09 de abril de 2021.</p>
 
-<p>OMS. Organização Mundial da Saúde. Organização Mundial de Médicos de Família. Integração da saúde mental nos cuidados de saúde primários: uma perspectiva global. 2008. Disponível em: <a href="https://www.who.int/eportuguese/publications/ Integracao_saude_mental_cuidados_primarios.pdf?ua=1">Integração da saúde mental nos cuidados de saúde primários</a>. Acesso em : 17 de abr de 2021</p>.
+<p>OMS. Organização Mundial da Saúde. Organização Mundial de Médicos de Família. Integração da saúde mental nos cuidados de saúde primários: uma perspectiva global. 2008. Disponível em: <a href="https://www.who.int/eportuguese/publications/Integracao_saude_mental_cuidados_primarios.pdf">Integração da saúde mental nos cuidados de saúde primários</a>. Acesso em : 17 de abr de 2021</p>.
 
 <p>PARANÁ (Estado). Rede de Saúde Mental. Disponível em: <a href="https://www.saude.pr.gov.br/Pagina/Saude-Mental">SESA</a> Acesso em 09 de abr de 2021.</p>
