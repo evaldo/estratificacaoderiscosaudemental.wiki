@@ -1,1 +1,1 @@
-Anotação de Dados de Estratificação de Riscos em Saúde Mental usando Semantic Data Dictionary
+Anotação Semântica de Dados da Estratificação de Riscos em Saúde Mental
