@@ -13,13 +13,8 @@
 
 <p>BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.</p>
 
+<p>BRASIL. Ministério da Saúde. Portaria Nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde (SUS). Disponível em: <a href="http://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html">PORTARIA Nº 3.088, DE 23 DE DEZEMBRO DE 2011</a>. Acesso em 14 de abr de 2021.</p>
+
 <p>ESPÍRITO SANTO (Estado). Protocolo de Classificação de Risco em Saúde Mental. Secretaria do Estado do Espírito Santo. 2018. Disponível em: <a href="https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjsmuOqrvHvAhWNI7kGHc34CpIQFjAAegQIBRAD&url=https%3A%2F%2Fsaude.es.gov.br%2FMedia%2Fsesa%2FProtocolo%2FPROTOCOLO%2520CLASSIFICACAO%2520DE%2520RISCO%2520EM%2520SAUDE%2520MENTAL.pdf&usg=AOvVaw15l0MS2_iw7NToHIFm7rOc">Protocolo da Classificação de Risco em Saúde Mental</a> Acesso em 09 de abril de 2021.</p>
 
 <p>PARANÁ (Estado). Rede de Saúde Mental. Disponível em: <a href="https://www.saude.pr.gov.br/Pagina/Saude-Mental">SESA</a> Acesso em 09 de abr de 2021.</p>
-
-
-
-
-
-
-
