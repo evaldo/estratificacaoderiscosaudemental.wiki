@@ -8,14 +8,12 @@
 
 <p align="justify">Um MHIS (Mental Health Information Systems) visa orientar o atendimento à população acometida por transtornos mentais, apoiando as decisões sobre a qualidade do atendimento contemplando etapas para coleta de dados, agrupamento e classificação, análise, divulgação e uso de dados sobre diferentes estudos (OMS, 2008). A estratificação de risco na saúde mental obedece a um processo que é iniciado a partir do acolhimento do paciente no sistema de saúde, utilizando de instrumentos para coleta de dados, processamento e análise das informações. A Figura 1 resume este processo.</p>
 
-Figura 1: Etapas da estratificação de riscos.
- 
 ![Risck Stratification Process](https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/processo_estratificacao.png)
 
 <p>AMERICAN PSYCHIATRIC ASSOCIATION, A. P. et al. Diagnostic and statistical manual of mental disorders (DSM-IV). Washington: Washington, DC: American psychiatric association, 1994.</p>
 <br>
 <p>BRASIL. Ministério da Saúde. Portaria Nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde (SUS). Disponível em: http://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html. Acesso em 14 de abr de 2021.</p>
-
+<br>
 BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.
 
 BRASIL. Presidência da República. Casa Civil. TelePSI: projeto é ampliado para profissionais de serviços essenciais. 2020. Disponível em: https://tinyurl.com/ktebwnce. Acesso em 10 de abr de 2020.
