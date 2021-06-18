@@ -11,3 +11,26 @@
 Figura 1: Etapas da estratificação de riscos.
  
 ![Risck Stratification Process](https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/processo_estratificacao.png)
+
+<p>AMERICAN PSYCHIATRIC ASSOCIATION, A. P. et al. Diagnostic and statistical manual of mental disorders (DSM-IV). Washington: Washington, DC: American psychiatric association, 1994.</p>
+<br>
+<p>BRASIL. Ministério da Saúde. Portaria Nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde (SUS). Disponível em: http://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html. Acesso em 14 de abr de 2021.</p>
+
+BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.
+
+BRASIL. Presidência da República. Casa Civil. TelePSI: projeto é ampliado para profissionais de serviços essenciais. 2020. Disponível em: https://tinyurl.com/ktebwnce. Acesso em 10 de abr de 2020.
+
+MELLO, Veronica de Pádua. Caminhos da educação em saúde na atenção básica: proposta de reorganização do grupo do parque. 2015. Tese de Doutorado. Universidade de São Paulo.
+
+MOTTA, Luis; BLAYA, Carolina; COSTA, Marianna De Abreu; PASSOS, Ives.  Telepsiquiatria: Estratificação de Riscos, Transição para o Cuidado Presencial e Telessuporte ao Profissional de Referência - Projeto TELEPSI. Disponível em:  https://www.researchgate.net/publication/ 344654886_Telepsiquiatria_Estratificacao_de_Riscos_Transicao_para_o_Cuidado_Presencial_e_Telessuporte_ao_Profissional_de_Referencia_-_Projeto_TELEPSI. Acesso em 09 de abr de 2021.
+
+MILLER, Charles C.; REARDON, Michael J.; SAFI, Hazim J. Risk stratification: a practical guide for clinicians. Cambridge University Press, 2001.
+OMS. Organização Mundial da Saúde. Organização Mundial de Médicos de Família. Integração da saúde mental nos cuidados de saúde primários: uma perspectiva global. 2008. Disponível em: https://www.who.int/eportuguese/publications/Integracao_saude_mental_cuidados_primarios.pdf. Acesso em : 17 de abr de 2021.
+
+PARANÁ (Estado). Rede de Saúde Mental. Disponível em: https://www.saude.pr.gov.br/Pagina/Saude-Mental Acesso em 09 de abr de 2021.
+
+PAULA, George Luiz Costa de. Classificação de risco em saúde mental: implicações clínicas, éticas e sócio-políticas. 2019.
+
+NCISH. S, SiM H. The assessment of clinical risk in mental health services. Manchester: The University of Manchester, 2018. Disponível em: https://documents.manchester.ac.uk/display.aspx?DocID=38466. Acesso em 09 de abr de 2021.
+
+WHO. World Health Organization Geneva. Classificação de transtornos mentais e de comportamento da CID - 10: descrições clínicas e diretrizes diagnósticas. Porto Alegre: Artmed, 1993
