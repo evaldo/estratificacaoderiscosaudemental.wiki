@@ -10,10 +10,10 @@
 
 ![Risck Stratification Process](https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/processo_estratificacao.png)
 
-<p>AMERICAN PSYCHIATRIC ASSOCIATION, A. P. et al. Diagnostic and statistical manual of mental disorders (DSM-IV). Washington: Washington, DC: American psychiatric association, 1994.</p>
-<br>
-<p>BRASIL. Ministério da Saúde. Portaria Nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde (SUS). Disponível em: http://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html. Acesso em 14 de abr de 2021.</p>
-<br>
+AMERICAN PSYCHIATRIC ASSOCIATION, A. P. et al. Diagnostic and statistical manual of mental disorders (DSM-IV). Washington: Washington, DC: American psychiatric association, 1994.
+
+BRASIL. Ministério da Saúde. Portaria Nº 3.088, de 23 de dezembro de 2011. Institui a Rede de Atenção Psicossocial para pessoas com sofrimento ou transtorno mental e com necessidades decorrentes do uso de crack, álcool e outras drogas, no âmbito do Sistema Único de Saúde (SUS). Disponível em: http://bvsms.saude.gov.br/bvs/saudelegis/gm/2011/prt3088_23_12_2011_rep.html. Acesso em 14 de abr de 2021.
+
 BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.
 
 BRASIL. Presidência da República. Casa Civil. TelePSI: projeto é ampliado para profissionais de serviços essenciais. 2020. Disponível em: https://tinyurl.com/ktebwnce. Acesso em 10 de abr de 2020.
