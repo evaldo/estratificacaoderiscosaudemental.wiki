@@ -1,6 +1,6 @@
 <html>
 <body>
-<h1>Introdução</h1>
+<h1>A Pesquisa</h1>
 <img src="https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/repository-open-graph-template_2.png?raw=true" width="600" height="380" align="left" style="float:left; margin-right:10px; margin-bottom:10px"/> 
 
 <p align="justify">O projeto sobre a Anotação Semântica de Dados aplicada à Estratificação de Riscos em Saúde Mental é resultado da colaboração entre o <a href="https://vilaverdejf.com.br/">Hospital Vila Verde Saúde Mental</a> situado em Juiz de Fora-MG, com o Programa em Pós-Graduação em Gestão e Organização do Conhecimento da Universidade Federal de Minas Gerais (<a href="http://ppggoc.eci.ufmg.br/">PPGGOC/UFMG</a>).</p>
