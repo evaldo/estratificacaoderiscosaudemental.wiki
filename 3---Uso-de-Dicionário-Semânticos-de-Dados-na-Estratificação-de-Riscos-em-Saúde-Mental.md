@@ -6,6 +6,7 @@
 
 ![](https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/docs/assets/img/OERSM_ver_artigo.png)
 
+As colunas do dataset são mapeadas para conceitos da OERSM. Questões de competência ilustram problemas que poderiam ser respondidos pela análise das variáveis na Tabela 1. (i) Quais questões foram respondidas por grupo? (ii) Quais planos de cuidados em saúde mental estão relacionados aos pacientes?  Os templates de metadados em Rashid et al. (2017) incluem o Dictionary Mapping (DM). Os conceitos utilizados para anotação do cabeçalho das tabelas foram reutilizados da ontologia OERSM, formando a ontologia base deste estudo específico. A Tabela 4 apresenta o CodeBook.
 
 
 
