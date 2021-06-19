@@ -2,7 +2,7 @@
 * Ontologia de domínio. Formaliza os conceitos do domínio da pesquisa. Deve-se buscar reutilizar ontologias consolidadas.
 * Dictionary Mapping (DM). Anota as colunas do dataset. Cada linha do DM mapeia uma coluna do dataset, formalizando-a conceitualmente, explicitando suas relações com os outros dados, bem como a sua proveniência.
 * CodeBook. Estrutura os dados categóricos  de um dataset, mapeando-os para conceitos correspondentes na ontologia. 
-Infosheet. Organiza os metadados de descrição do SDD.
+* Infosheet. Organiza os metadados de descrição do SDD.
 * GC (RDF). Resulta da interpretação da dupla: "SDD (templates de metadados) + Dados" pelo script de anotação. Caso seja necessário persistir os dados, o usuário pode armazenar o grafo em um triplestore  para consulta posterior dos dados.
 
 <p align="justifiy">Inicialmente, os dados mapeados para as ontologias pelo SDD são as colunas do próprio dataset. Os objetos caracterizados nos datasets podem estar implicitamente representados. Os objetos implícitos serão explicitados no SDD e formalizados no grafo final gerado. A explicitação dos objetos implícitos favorece a integração semântica dos dados nos níveis conceituais mais abstratos do domínio do projeto, permitindo normalizar e harmonizar interpretações de conceitos que descrevem dados que se deseja integrar.</p>
