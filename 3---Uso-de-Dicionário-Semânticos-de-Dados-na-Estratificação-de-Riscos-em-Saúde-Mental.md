@@ -2,7 +2,7 @@
 
 [Coleção de Dados](https://github.com/evaldo/estratificacaoderiscosaudemental/blob/master/dataset/data.csv)
 
-<p align = "justify">A anotação é feita com o uso da Ontologia da Estratificação de Riscos em Saúde Mental (OERSM) (Figura 2). A OERSM foi modelada a partir do entendimento do domínio em reuniões com a equipe assistencial do hospital, e com base no referencial teórico.</p>
+<p align = "justify">A anotação é feita com o uso da Ontologia da Estratificação de Riscos em Saúde Mental (OERSM). A OERSM foi modelada a partir do entendimento do domínio em reuniões com a equipe assistencial do hospital, e com base no referencial teórico.</p>
 
 
 
