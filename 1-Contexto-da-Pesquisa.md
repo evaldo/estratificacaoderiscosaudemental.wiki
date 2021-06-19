@@ -7,9 +7,9 @@
 <p align="justify">Esta pesquisa apresenta, por meio destas páginas no GitHub, um “caso de uso” (exemplo) do SDD no domínio de estratificação de riscos de saúde mental. O objetivo é preparar e organizar os dados deste domínio para potencializar análises futuras. Além disso, vale ressaltar, que esta abordagem se situa nas fases iniciais do ciclo de vida do data science, que preconiza a organização conceitual, na preparação de dados em ciência de dados (MICROSOFT, 2020).</p>
 
 REFERÊNCIAS
-BAX, M. P. ; SILVA, Evaldo de Oliveira . Dicionários Semânticos de Dados para Integrar Dados de Prontuários Eletrônicos de Pacientes (Semantic Data Dictionary to Integrate Data of Electronic Medical Records). In: Ontobras, 2020, Vitória. Proceedings of the XIII Seminar on Ontology Research in Brazil and IV Doctoral and Masters Consortium on Ontologies (ONTOBRAS 2020). Aachen: CEUR, 2020. v. 2728. p. 298-303.
+<p>BAX, M. P. ; SILVA, Evaldo de Oliveira . Dicionários Semânticos de Dados para Integrar Dados de Prontuários Eletrônicos de Pacientes (Semantic Data Dictionary to Integrate Data of Electronic Medical Records). In: Ontobras, 2020, Vitória. Proceedings of the XIII Seminar on Ontology Research in Brazil and IV Doctoral and Masters Consortium on Ontologies (ONTOBRAS 2020). Aachen: CEUR, 2020. v. 2728. p. 298-303.</p>
 
-BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.
+<p>BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. Saúde mental / Ministério da Saúde, Secretaria de Atenção à Saúde, Departamento de Atenção Básica, Departamento de Ações Programáticas Estratégicas. – Brasília : Ministério da Saúde. Caderno de Atenção Básica, 2013.</p>
 
 CEUSTERS, Werner; SMITH, Barry. Foundations for a realist ontology of mental disease. Journal of biomedical semantics, v. 1, n. 1, p. 1-23, 2010.
 
