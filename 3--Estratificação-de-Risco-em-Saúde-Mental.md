@@ -20,7 +20,7 @@ BRASIL. Presidência da República. Casa Civil. TelePSI: projeto é ampliado par
 
 MELLO, Veronica de Pádua. Caminhos da educação em saúde na atenção básica: proposta de reorganização do grupo do parque. 2015. Tese de Doutorado. Universidade de São Paulo.
 
-MOTTA, Luis; BLAYA, Carolina; COSTA, Marianna De Abreu; PASSOS, Ives.  Telepsiquiatria: Estratificação de Riscos, Transição para o Cuidado Presencial e Telessuporte ao Profissional de Referência - Projeto TELEPSI. Disponível em:  https://www.researchgate.net/publication/ 344654886_Telepsiquiatria_Estratificacao_de_Riscos_Transicao_para_o_Cuidado_Presencial_e_Telessuporte_ao_Profissional_de_Referencia_-_Projeto_TELEPSI. Acesso em 09 de abr de 2021.
+MOTTA, Luis; BLAYA, Carolina; COSTA, Marianna De Abreu; PASSOS, Ives.  Telepsiquiatria: Estratificação de Riscos, Transição para o Cuidado Presencial e Telessuporte ao Profissional de Referência - Projeto TELEPSI. Disponível em:  https://www.researchgate.net/publication/344654886_Telepsiquiatria_Estratificacao_de_Riscos_Transicao_para_o_Cuidado_Presencial_e_Telessuporte_ao_Profissional_de_Referencia_-_Projeto_TELEPSI. Acesso em 09 de abr de 2021.
 
 MILLER, Charles C.; REARDON, Michael J.; SAFI, Hazim J. Risk stratification: a practical guide for clinicians. Cambridge University Press, 2001.
 OMS. Organização Mundial da Saúde. Organização Mundial de Médicos de Família. Integração da saúde mental nos cuidados de saúde primários: uma perspectiva global. 2008. Disponível em: https://www.who.int/eportuguese/publications/Integracao_saude_mental_cuidados_primarios.pdf. Acesso em : 17 de abr de 2021.
